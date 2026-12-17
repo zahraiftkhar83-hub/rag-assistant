@@ -4,4 +4,3 @@ openai
 pypdf
 sentence-transformers
 numpy
-

@@ -1,6 +1,6 @@
 
 streamlit
-openai
+groq
 pypdf
 sentence-transformers
 numpy

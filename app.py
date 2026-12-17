@@ -4,7 +4,7 @@ import io
 import os
 import hashlib
 import numpy as np
-import faiss
+
 
 from pypdf import PdfReader
 from sentence_transformers import SentenceTransformer
